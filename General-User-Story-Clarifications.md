@@ -9,7 +9,7 @@
 
 * You can use the django admin interface to do most of these (don't want admins typing in arbitrary sql)
 
-## Steam vs Inbox
+## Stream vs Inbox
 
 * In terms of stream:
   * When Steph logs into her node she’ll see her stream and my public post
