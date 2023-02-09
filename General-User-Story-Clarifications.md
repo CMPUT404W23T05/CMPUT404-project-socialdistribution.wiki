@@ -8,3 +8,22 @@
   * As a server admin, I can limit nodes connecting to me via authentication
 
 * You can use the django admin interface to do most of these (don't want admins typing in arbitrary sql)
+
+## Steam vs Inbox
+
+* In terms of stream:
+  * When Steph logs into her node she’ll see her stream and my public post
+  * As an author, I want to pull in my github activity to my “stream”
+  * As an author, I want to post posts to my “stream"
+
+* In terms of inbox:
+  * Likes, Comments, Public Posts, Friends Only posts, Private posts are all sent to the inbox of the author.
+
+
+* Stream is a view. 
+* Stream will show what is in the inbox and maybe other things.
+
+* An inbox is an endpoint and a model object.
+* Inbox is what people send their posts to if you follow them.
+
+* The posts you post should appear in your stream, even if you didn't send it to your inbox.
